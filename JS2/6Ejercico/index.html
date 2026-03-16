@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de biblioteca</title>
+  </head>
+  <body>
+    <h2>Biblioteca</h2>
+
+    <h3>Registrar Libro</h3>
+
+    <input
+      type="text"
+      id="tituloLibro"
+      placeholder="Título del libro"
+    /><br /><br />
+    <input type="text" id="autorLibro" placeholder="Autor" /><br /><br />
+
+    <button onclick="agregarLibro()">Registrar Libro</button>
+
+    <h3>Libros registrados</h3>
+
+    <div id="listaLibros"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

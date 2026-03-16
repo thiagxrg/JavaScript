@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inventario</title>
+  </head>
+  <body>
+    <h2>Inventario de Tienda</h2>
+    <h3>Registrar Producto</h3>
+
+    <input type="text" id="nombreProducto" placeholder="Nombre" /><br /><br />
+    <input type="number" id="precioProducto" placeholder="Precio" /><br /><br />
+    <input
+      type="number"
+      id="cantidadProducto"
+      placeholder="Cantidad"
+    /><br /><br />
+
+    <button onclick="registrarProducto()">Registrar Producto</button>
+
+    <p id="mensajeRegistro"></p>
+
+
+    <h3>Consultar Producto</h3>
+
+    <input
+      type="text"
+      id="buscarProducto"
+      placeholder="Nombre del producto"
+    /><br /><br />
+
+    <button onclick="consultarProducto()">Consultar</button>
+
+    <p id="mensajeConsulta"></p>
+
+
+    <h3>Valor Total del Inventario</h3>
+
+    <button onclick="verValorInventario()">Calcular Valor Inventario</button>
+
+    <p id="valorInventario"></p>
+
+    <script src="script.js"></script>
+  </body>
+</html>

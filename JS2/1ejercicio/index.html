@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cuentas Bancarias</title>
+  </head>
+  <body>
+    <h2>Banco</h2>
+
+    <div id="acceso">
+      <h3>Crear Cuenta</h3>
+
+      <input type="text" id="nombre" placeholder="Nombre" /><br /><br />
+      <input type="text" id="usuario" placeholder="Usuario" /><br /><br />
+      <input
+        type="password"
+        id="password"
+        placeholder="Contraseña"
+      /><br /><br />
+
+      <button onclick="crearCuenta()">Crear Cuenta</button>
+      <p id="CrearCuenta"></p>
+
+      <h3>Iniciar Sesión</h3>
+
+      <input type="text" id="usuarioLogin" placeholder="Usuario" /><br /><br />
+      <input
+        type="password"
+        id="passwordLogin"
+        placeholder="Contraseña"
+      /><br /><br />
+
+      <button onclick="login()">Iniciar Sesión</button>
+      <p id="IniciodeSesion"></p>
+    </div>
+
+    <div id="operacionesBanco" style="display: none">
+      <h3>Operaciones</h3>
+
+      <input type="number" id="cantidad" placeholder="Cantidad" /><br /><br />
+
+      <button onclick="depositar()">Depositar</button>
+      <button onclick="retirar()">Retirar</button>
+      <button onclick="verSaldo()">Ver Saldo</button>
+
+      <button onclick="cerrarSesion()">Cerrar Sesión</button>
+      <p id="cerrarSesion"></p>
+
+      <p id="Operaciones"></p>
+    </div>
+
+    <script src="scrip.js"></script>
+  </body>
+</html>

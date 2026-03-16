@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1</title>
+</head>
+<body>
+    <!--Ejercico   1-->
+    <button onclick="mostrarMensaje()" id="btnMensaje">Mostrar mensaje</button>
+    <p id="resultado"></p>
+   
+
+    <!--Ejercico   2-->
+    <label for="input1">Ingrese un primer numero</label>
+    <input id="input1" type="number">
+
+    <label for="input2">Ingrese un segundo numero</label>
+    <input id="input2" type="number">
+
+    <button onclick="sumarNumeros()" id="btnSuma">Sumar</button>
+    <p id="resultadoSuma"></p>
+
+
+
+    <!--Ejercico   3-->
+
+    <button onclick="FondoRojo()" id = btnFondoRojo>Rojo</button>
+    <button onclick="FondoAzul()" id = btnFondoAzul>Azul</button>
+    <button onclick="FondoVerde()" id = btnFondoVerde>Verde</button>
+    <p> </p>
+
+
+
+    
+    <!--Ejercico   4-->
+    <button id = "btnClick" onclick="contadorClicks()" >Da click</button>
+    <p id="contador">0</p>
+
+
+
+
+
+    <!--Ejercico   5-->
+
+    <label for="aggElementos">Escribir equipos de futbol</label>
+    <input id="aggElementos" type="text">
+
+    <button onclick="agregarEquipo()">Agregar</button>
+    <ul id="listaEquipos"></ul>
+
+    <!--Ejercico   6-->
+
+    <form action="Validar Formluario">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required><br><br>
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" required><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" required><br><br>
+        <button onclick= "Formulario()">Enviar</button>
+        <p id="alerta"></p>
+    </form>
+
+    <!--Ejercico   7-->
+
+    <label for="numero"></label>
+    <input type="number" id="numero"><br><br>
+    <button onclick="calculadora('+')" id="sumar">+</button>
+    <button onclick="calculadora('-')" id="restar">-</button>
+    <button onclick="calculadora('*')" id="multiplicar">X</button>
+    <button onclick="calculadora('/')" id="dividir">/</button>
+    <button onclick="calcular()" id="resultado">=</button>
+    <p id="resultadoCal"></p>
+
+
+
+    <!--Ejercico   8-->
+    <label for="tarea">Escribir una tarea</label>
+    <input type="text" id="tarea">
+    <button onclick="agregarTarea()">Agregar</button>
+
+    <ul id="listaTareas"></ul>
+    
+
+
+
+    <!--Ejercico   9-->
+    
+    <p id="temporizador">0</p>
+    <button onclick="iniciar()">Iniciar</button>
+    <button onclick="detener()">Detener</button>
+    <button onclick="reiniciar()">Reiniciar</button>
+
+
+
+
+    <script src="scripts.js"></script>
+</body>
+</html>

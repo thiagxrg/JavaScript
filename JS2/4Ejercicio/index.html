@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Productos de la tienda</h2>
+
+    <div>
+      <p>Mouse - $50000</p>
+      <button onclick="agregarAlCarrito('Mouse', 50000)">
+        Agregar al carrito
+      </button>
+    </div>
+
+    <br />
+
+    <div>
+      <p>Teclado - $80000</p>
+      <button onclick="agregarAlCarrito('Teclado', 80)">
+        Agregar al carrito
+      </button>
+    </div>
+
+    <br />
+
+    <div>
+      <p>Audífonos - $150000</p>
+      <button onclick="agregarAlCarrito('Audifonos', 150000)">
+        Agregar al carrito
+      </button>
+    </div>
+
+    <div>
+      <p>Pc - $5000000</p>
+      <button onclick="agregarAlCarrito('Pc', 5000000)">
+        Agregar al carrito
+      </button>
+    </div>
+
+
+    <h2>Carrito</h2>
+
+    <div id="listaCarrito"></div>
+
+    <h3 id="total">Total: $0</h3>
+
+    <script src="script.js"></script>
+  </body>
+</html>
